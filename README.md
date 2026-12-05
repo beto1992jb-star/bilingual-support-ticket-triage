@@ -35,13 +35,13 @@ python train_and_predict.py tickets_train.csv nuevos.csv predictions.csv
 
 ## 5. Diagnostic Visuals
 
-- Automation Rate vs. Automated Accuracy
+- `Automation Rate vs. Automated Accuracy`
 
-- Model Comparison (5-Fold Stratified CV Macro-F1)
+- `Model Comparison (5-Fold Stratified CV Macro-F1)`
 
-- Per-Class F1-Score (Held-Out 20% Test Set)
+- `Per-Class F1-Score (Held-Out 20% Test Set)`
 
-- Confusion Matrix (Held-Out 20% Test Set)
+- `Confusion Matrix (Held-Out 20% Test Set)`
 
 ## 6. Deliverables
 - `train_and_predict.py`: End-to-end training, evaluation, plotting, and inference script.
