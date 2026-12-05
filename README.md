@@ -33,7 +33,17 @@ python train_and_predict.py tickets_train.csv nuevos.csv predictions.csv
   - `cancellation`: `0.7399` (`n = 91`)
   - `product_quality`: `0.7393` (`n = 164`)
 
-## 5. Deliverables
+5. Diagnostic Visuals
+
+Automation Rate vs. Automated Accuracy
+
+Model Comparison (5-Fold Stratified CV Macro-F1)
+
+Per-Class F1-Score (Held-Out 20% Test Set)
+
+Confusion Matrix (Held-Out 20% Test Set)
+
+## 6. Deliverables
 - `train_and_predict.py`: End-to-end training, evaluation, plotting, and inference script.
 - `predictions.csv`: Output predictions (`ticket_id`, `predicted_category`, `confidence`, `needs_review`).
 - `model_comparison.png`, `confusion_matrix.png`, `f1_by_class.png`, `automation_vs_accuracy.png`: Diagnostic plots.
