@@ -33,7 +33,7 @@ python train_and_predict.py tickets_train.csv nuevos.csv predictions.csv
   - `cancellation`: `0.7399` (`n = 91`)
   - `product_quality`: `0.7393` (`n = 164`)
 
-5. Diagnostic Visuals
+## 5. Diagnostic Visuals
 
 Automation Rate vs. Automated Accuracy
 
